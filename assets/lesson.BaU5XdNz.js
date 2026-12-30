@@ -1,0 +1,1 @@
+var e=(e,t={})=>({problem:{kind:`calculation`,text:e},...t}),t=(e,t,n,r={})=>({problem:{kind:e,mode:t,values:n},...r}),n=(e,t,n,r={})=>({problem:{kind:e,mode:t,values:Object.fromEntries(Object.entries(n).map(([e,t])=>[e,String(t)]))},numbers:n,...r});export{t as n,n as r,e as t};

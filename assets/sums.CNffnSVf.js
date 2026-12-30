@@ -1,0 +1,1 @@
+function e(...e){let[n,...r]=e.filter(([e])=>e!==0);return n?[`${n[0]<0?`−`:``}${t(n)}`,...r.map(e=>` ${e[0]<0?`−`:`+`} ${t(e)}`)].join(``):`0`}function t([e,t]){let n=Math.abs(e);return n===1&&t?t:`${n}${t}`}export{e as t};

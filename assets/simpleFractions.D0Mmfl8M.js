@@ -1,0 +1,1 @@
+import{n as e}from"./chance.-xwKKQi4.js";var t=[[1,2],[1,3],[2,3],[1,4],[3,4],[1,5],[2,5],[3,5],[4,5],[1,6],[5,6],[3,8],[5,8],[7,8]],n=n=>e(n,t);export{n as simpleFraction};

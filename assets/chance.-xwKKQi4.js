@@ -1,0 +1,1 @@
+var e=(e,t,n)=>t+Math.floor(e()*(n-t+1)),t=(t,n)=>n[e(t,0,n.length-1)];export{t as n,e as t};
